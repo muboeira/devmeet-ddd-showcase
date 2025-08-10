@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+dist/
+coverage/
+
+# Generated files
+*.min.js
+*.min.css
+
+# Environment files
+.env*
+!.env.example
+
+# Package files
+package-lock.json
+yarn.lock
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
